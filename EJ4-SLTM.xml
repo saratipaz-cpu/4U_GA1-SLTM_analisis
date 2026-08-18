@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?> <!-- Declaración XML: versión y codificación-->
+<!-- SLTM-->
+
+<!-- Ejercicio 2: Catálogo de productos electrónicos XML-->
+
+<catalogo> <!-- Inicio del elemento raíz -->
+    <producto> <!-- Inicio del elemento hijo llamado producto --> 
+        <nombre>Smartphone XYZ</nombre> <!-- Nombre denominado al producto-->
+        <descripcion> Un Smartphine avanzado con excelentes características</descripcion> <!-- Detalles generales del producto -->
+        <precio>499.99</precio> <!-- Valor monetario del producto-->
+        <caracteristicas> <!-- Desgloce de subtemas relacionados a las características específicas del producto-->
+            <caracteristica nombre="Pantalla">5.5 Pulgadas</caracteristica>
+            <caracteristica nombre="Procesador">Snapdragon 855</caracteristica>
+            <caracteristica nombre="Memoria RAM">6 GB</caracteristica>
+        </caracteristicas>
+    </producto>
+    <producto> <!-- Inicio del elemento hijo llamado producto --> 
+        <nombre>Tablet ABC</nombre> <!-- Nombre denominado al producto-->
+        <descripcion> Una Tablet versátil para el trabajo y el entretenimiento</descripcion> <!-- Detalles generales del producto -->
+        <precio>299.99</precio> <!-- Valor monetario del producto-->
+        <caracteristicas> <!-- Desgloce de subtemas relacionados a las características específicas del producto-->
+            <caracteristica nombre="Pantalla">10.1 Pulgadas</caracteristica>
+            <caracteristica nombre="Procesador">Intel Core i5</caracteristica>
+            <caracteristica nombre="Memoria RAM">128 GB</caracteristica>
+            <caracteristica nombre="Sistema Operativo">Android 10</caracteristica>
+        </caracteristicas>
+    </producto>
+    <producto> <!-- Inicio del elemento hijo llamado producto 1 --> 
+        <nombre>Audifono XTech XTH-355</nombre> <!-- Nombre denominado al producto-->
+        <descripcion> Un par de Audífonos para niños con limitaciones de volumen</descripcion> <!-- Detalles generales del producto -->
+        <precio>77.99</precio> <!-- Valor monetario del producto-->
+        <caracteristicas> <!-- Desgloce de subtemas relacionados a las características específicas del producto-->
+            <caracteristica nombre="Conectividad">Con Cable</caracteristica>
+            <caracteristica nombre="Color">Rosado</caracteristica>
+            <caracteristica nombre="dB"> Protección hasta 94dB</caracteristica>
+        </caracteristicas>
+    </producto>
+    <producto> <!-- Inicio del elemento hijo llamado producto 2 --> 
+        <nombre> Impresora Cannon G1110</nombre> <!-- Nombre denominado al producto-->
+        <descripcion>Una impresora de inyección de Tinta proporciona un diseño de sistema de tanques de tinta integrada</descripcion> <!-- Detalles generales del producto -->
+        <precio>499.99</precio> <!-- Valor monetario del producto-->
+        <caracteristicas> <!-- Desgloce de subtemas relacionados a las características específicas del producto-->
+            <caracteristica nombre="Impresiones">6,000 páginas blanco y negro, 7,000 a color</caracteristica>
+            <caracteristica nombre="Resolución a Color">4800 dpi</caracteristica>
+            <caracteristica nombre="Velocidad"> 8.8 imágenes por minuto</caracteristica>
+        </caracteristicas>
+    </producto>
+    <producto> <!-- Inicio del elemento hijo llamado producto 3 --> 
+        <nombre> Notebook HP </nombre> <!-- Nombre denominado al producto-->
+        <descripcion> Una Notebook HP de modelo victus Gaming 15 especializado en trabajo complejos</descripcion> <!-- Detalles generales del producto -->
+        <precio>9332.99</precio> <!-- Valor monetario del producto-->
+        <caracteristicas> <!-- Desgloce de subtemas relacionados a las características específicas del producto-->
+            <caracteristica nombre="Modelo">Victus Gaming 15</caracteristica>
+            <caracteristica nombre="Capacidad SSD">Samsung</caracteristica>
+            <caracteristica nombre="Memoria RAM"> 16 GB</caracteristica>
+        </caracteristicas>
+    </producto>
+    <producto> <!-- Inicio del elemento hijo llamado producto 4--> 
+        <nombre>Teclado alambrico </nombre> <!-- Nombre denominado al producto-->
+        <descripcion> Un teclado alámbrico para gamers con un diseño llamativo y creativo</descripcion> <!-- Detalles generales del producto -->
+        <precio>499.99</precio> <!-- Valor monetario del producto-->
+        <caracteristicas> <!-- Desgloce de subtemas relacionados a las características específicas del producto-->
+            <caracteristica nombre="Modelo">K673RBG-M</caracteristica>
+            <caracteristica nombre="Marca">Redragon Magnetico Switch Red</caracteristica>
+            <caracteristica nombre="Color"> Negro</caracteristica>
+        </caracteristicas>
+    </producto>
+    <producto> <!-- Inicio del elemento hijo llamado producto 5--> 
+        <nombre>Adaptador de Red</nombre> <!-- Nombre denominado al producto-->
+        <descripcion> Es un adaptador de red para la conexión tipo USB y Ethernet</descripcion> <!-- Detalles generales del producto -->
+        <precio>160.99</precio> <!-- Valor monetario del producto-->
+        <caracteristicas> <!-- Desgloce de subtemas relacionados a las características específicas del producto-->
+            <caracteristica nombre="Marca">Manhattan</caracteristica>
+            <caracteristica nombre="Modelo">509800</caracteristica>
+            <caracteristica nombre="Puertos"> 3 Puertos</caracteristica>
+        </caracteristicas>
+    </producto>
+    <producto> <!-- Inicio del elemento hijo llamado producto 6--> 
+        <nombre>Soporte plegable</nombre> <!-- Nombre denominado al producto-->
+        <descripcion> Un soporte plegable utilizado para un volante de simulación, pedales y palanca</descripcion> <!-- Detalles generales del producto -->
+        <precio>791.99</precio> <!-- Valor monetario del producto-->
+        <caracteristicas> <!-- Desgloce de subtemas relacionados a las características específicas del producto-->
+            <caracteristica nombre="Modelo">A10</caracteristica>
+            <caracteristica nombre="Codigo">soptim-pxn-a10</caracteristica>
+            <caracteristica nombre="Color"> Negro</caracteristica>
+        </caracteristicas>
+    </producto>
+    <producto> <!-- Inicio del elemento hijo llamado producto 7--> 
+        <nombre>SSD Externo</nombre> <!-- Nombre denominado al producto-->
+        <descripcion> Es un SDD Externo, una unidad de estado sólido de 500GB</descripcion> <!-- Detalles generales del producto -->
+        <precio>1632.99</precio> <!-- Valor monetario del producto-->
+        <caracteristicas> <!-- Desgloce de subtemas relacionados a las características específicas del producto-->
+            <caracteristica nombre="Marca">Kingston</caracteristica>
+            <caracteristica nombre="Capacidad">500 GB</caracteristica>
+            <caracteristica nombre="Modelo"> SXS2000</caracteristica>
+        </caracteristicas>
+    </producto>
+    <producto> <!-- Inicio del elemento hijo llamado producto 8--> 
+        <nombre>Disco Duro</nombre> <!-- Nombre denominado al producto-->
+        <descripcion> Es un disco duro interno, especializado para camaras de</descripcion> <!-- Detalles generales del producto -->
+        <precio>1650.99</precio> <!-- Valor monetario del producto-->
+        <caracteristicas> <!-- Desgloce de subtemas relacionados a las características específicas del producto-->
+            <caracteristica nombre="Capacidad">4TB</caracteristica>
+            <caracteristica nombre="Video">64 camaras</caracteristica>
+            <caracteristica nombre="Sensores"> VG Integrados</caracteristica>
+        </caracteristicas>
+    </producto>
+    <producto> <!-- Inicio del elemento hijo llamado producto 9--> 
+        <nombre>Reloj</nombre> <!-- Nombre denominado al producto-->
+        <descripcion> ES un reloj argom Skeiwatch color negro con diseño elegante</descripcion> <!-- Detalles generales del producto -->
+        <precio>305.99</precio> <!-- Valor monetario del producto-->
+        <caracteristicas> <!-- Desgloce de subtemas relacionados a las características específicas del producto-->
+            <caracteristica nombre="Pantalla">1.45 in</caracteristica>
+            <caracteristica nombre="Bateria">25 dias</caracteristica>
+            <caracteristica nombre="Banda"> Inteligente B20</caracteristica>
+        </caracteristicas>
+    </producto>
+    <producto> <!-- Inicio del elemento hijo llamado producto 10--> 
+        <nombre>SmartWatch</nombre> <!-- Nombre denominado al producto-->
+        <descripcion> Es un Smartwatch Marca Argom Modelo Skeiwatch S40 Color Beige con diseño atractivo</descripcion> <!-- Detalles generales del producto -->
+        <precio>478.99</precio> <!-- Valor monetario del producto-->
+        <caracteristicas> <!-- Desgloce de subtemas relacionados a las características específicas del producto-->
+            <caracteristica nombre="Color">Beige</caracteristica>
+            <caracteristica nombre="Modelo">Skeiwatch S40</caracteristica>
+            <caracteristica nombre="Marca"> Argom</caracteristica>
+        </caracteristicas>
+    </producto>
+</catalogo>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?> <!-- Declaración XML: versión y codificación-->
+<!-- SLTM-->
+<libro id="025" autor="Sara Tipáz"
+    anio="2026" disponible="True">
+    <titulo>Introduccion a Amazon Web Services</titulo>
+    <editorial>Editorial Tech</editorial>
+</libro>

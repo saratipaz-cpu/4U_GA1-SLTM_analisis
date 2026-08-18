@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?> <!-- Declaración XML: versión y codificación-->
+<!-- SLTM-->
+
+<!-- Empleados de una empresa XML-->
+
+<empleados> <!-- Inicia el elemento raíz-->
+    <empleado> <!-- Inicia emelemnto hijo con nombre empleado-->
+        <nombre>Sara</nombre> <!-- Nombre que recibe el empleado-->
+        <apellido>Tipáz</apellido> <!-- Apellido que recibe el empleado-->
+        <edad>19</edad> <!-- Edad que recibe el empleado-->
+        <departamento>Ventas</departamento> <!-- Area de trabajo que recibe el empleado-->
+        <cargo>Ejecutivo de ventas</cargo> <!-- Puestod de trabajo que recibe el empleado-->
+    </empleado>
+    <empleado> <!-- Inicia emelemnto hijo con nombre empleado-->
+        <nombre>Leslie</nombre> <!-- Nombre que recibe el empleado-->
+        <apellido>Velásquez</apellido> <!-- Apellido que recibe el empleado-->
+        <edad>17</edad> <!-- Edad que recibe el empleado-->
+        <departamento>Finanzas</departamento> <!-- Area de trabajo que recibe el empleado-->
+        <cargo>Analista Financiero</cargo> <!-- Puestod de trabajo que recibe el empleado-->
+    </empleado>
+    <empleado> <!-- Inicia emelemnto hijo con nombre empleado-->
+        <nombre>Noemy</nombre> <!-- Nombre que recibe el empleado-->
+        <apellido>Mejía</apellido> <!-- Apellido que recibe el empleado-->
+        <edad>18</edad> <!-- Edad que recibe el empleado-->
+        <departamento>Marketing</departamento> <!-- Area de trabajo que recibe el empleado-->
+        <cargo>Especialista en redes sociales</cargo> <!-- Puestod de trabajo que recibe el empleado-->
+    </empleado>
+</empleados>

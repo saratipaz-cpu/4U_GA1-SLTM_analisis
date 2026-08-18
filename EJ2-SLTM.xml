@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?> <!-- Declaración XML: versión y codificación-->
+<!-- SLTM-->
+
+<catalogo><!-- Elemento raíz único del documento-->
+    <libro id="bk101"> <!-- Elemento hijo con atributo id-->
+        <titulo>Programación en Java</titulo> <!-- Texto del Titulo-->
+        <autor>Juan Pérez</autor> <!-- Autor del Libro-->
+        <precio moneda="USD">25.50</precio> <!-- Elemento con atributo y contenido numérico-->
+        <publicacion>2023-09-01</publicacion><!-- Fecha en formato ISO 8601-->
+    </libro> <!-- Cierre-->
+</catalogo> <!-- Cierre -->

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?> <!-- Declaración XML: versión y codificación-->
+<!-- SLTM-->
+
+<!-- Ejercicio 1: Lista de libros XML-->
+
+<libros> <!-- Inicio del elemento raíz-->
+    <libro titulo="Cien Años de Soledad" autor="Gabriel García Márquez" año="1967"/> <!-- Elemento hijo en conjunto con los atributos de titulo, autor y año-->
+    <libro titulo="1984" autor="George Orwell" año="1949"/> <!-- Elemento hijo en conjunto con los atributos de titulo, autor y año-->
+    <libro titulo="El gran Gatsby" autor="F. Scott Fitzgerald" año="1925"/> <!-- Elemento hijo en conjunto con los atributos de titulo, autor y año-->
+    <libro titulo="Veinte Poemas de Amor y Una Canción Desesperada" autor="Pablo Neruda" año="1924"/> <!-- Elemento hijo en conjunto con los atributos de titulo, autor y año-->
+    <libro titulo="Hojas de Hierba" autor="Walt Whitman" año="1855"/> <!-- Elemento hijo en conjunto con los atributos de titulo, autor y año-->
+    <libro titulo="Noches Blancas" autor="Fiódor Dostoyevski" año="1848"/> <!-- Elemento hijo en conjunto con los atributos de titulo, autor y año-->
+    <libro titulo="En Agosto Nos Vemos" autor="Gabriel García Márquez" año="2024"/> <!-- Elemento hijo en conjunto con los atributos de titulo, autor y año-->
+    <libro titulo="Poesía Humanos" autor="César Vallejos" año="1939"/> <!-- Elemento hijo en conjunto con los atributos de titulo, autor y año-->
+    <libro titulo="Carta de Amor a los Muertos" autor="Ava Dellaira" año="2014"/> <!-- Elemento hijo en conjunto con los atributos de titulo, autor y año-->
+    <libro titulo="Mil Grullas" autor="Elsa Bornemann" año="1981"/> <!-- Elemento hijo en conjunto con los atributos de titulo, autor y año-->
+    <libro titulo="La Tregua" autor="Mario Benedetti" año="1960"/> <!-- Elemento hijo en conjunto con los atributos de titulo, autor y año-->
+    <libro titulo="El Diario de Ana Frank" autor="Ana Frank" año="1947"/> <!-- Elemento hijo en conjunto con los atributos de titulo, autor y año-->
+    <libro titulo="El Mapa de los Anhelos" autor="Alice Kellen" año="2022"/> <!-- Elemento hijo en conjunto con los atributos de titulo, autor y año-->
+</libros>
